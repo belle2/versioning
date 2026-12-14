@@ -11,7 +11,7 @@ import shutil
 import subprocess
 
 # recommended release
-_recommended_release = 'light-2609-luna'
+_recommended_release = 'light-2611-makemake'
 
 # list of supported full releases
 _supported_releases = [
@@ -27,7 +27,7 @@ _supported_pre_releases = [
 
 # list of supported light releases
 _supported_light_releases = [
-    'light-2511-gacrux', 'light-2601-hyperion', 'light-2603-ina', 'light-2604-jellyfish', 'light-2607-kasei', 'light-2609-luna',
+    'light-2601-hyperion', 'light-2603-ina', 'light-2604-jellyfish', 'light-2607-kasei', 'light-2609-luna', 'light-2611-makemake',
 ]
 
 assert _supported_releases == sorted(_supported_releases)
